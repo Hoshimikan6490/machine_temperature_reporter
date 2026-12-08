@@ -7,8 +7,5 @@
 	"scripts": {
 		"start": "node src/index.js",
 		"test": "node src/index.js --once"
-	},
-	"dependencies": {
-		"dotenv": "^18.0.7"
 	}
 }

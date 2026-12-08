@@ -1,4 +1,9 @@
-import 'dotenv/config';
+// .envがない場合は、実行環境の環境変数をそのまま使う
+try {
+	process.loadEnvFile();
+} catch (err) {
+	if (err.code !== 'ENOENT') throw err;
+}
 
 /**
  * 環境変数から数値を読み込み、型を確保します。
